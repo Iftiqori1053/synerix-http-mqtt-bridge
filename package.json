@@ -1,0 +1,17 @@
+{
+  "name": "synerix-http-mqtt-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HTTP-to-MQTT bridge for SYNERIX ESP32 relay control",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mqtt": "^5.10.4"
+  }
+}
